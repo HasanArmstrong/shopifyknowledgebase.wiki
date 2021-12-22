@@ -8,7 +8,7 @@ This introduced a problem for themes with a build pipeline e.g. webpack , which 
 
 Shopify solution Git subtree. https://shopify.dev/themes/best-practices/version-control 
 
-What is git subtree? Subtree is a reference to another repository url/branch/tag
+What is git subtree? Subtree is a reference to another repository url/branch/tag within a repository url/branch/tag
 
 ![](https://pbs.twimg.com/media/EHMCnukXYAIZK3D?format=jpg&name=medium)
 
