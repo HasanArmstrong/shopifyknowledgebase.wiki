@@ -1,0 +1,31 @@
+Shopify introduced the GitHub integration as part of their 2.0 release. 
+
+This allowed stores to use version control for their themes. 
+
+This integration also allowed for backfilling.
+
+This introduced a problem for themes with a build pipeline e.g. webpack , which was how to manage source code and compiled code in Github?
+
+Shopify solution Git subtree. https://shopify.dev/themes/best-practices/version-control 
+
+What is git subtree? Subtree is a reference to another repository url and branch/tag
+
+![](https://pbs.twimg.com/media/EHMCnukXYAIZK3D?format=jpg&name=medium)
+
+Git subtree using branches
+
+- Seperate branch for source code and compiled code
+- Compiled code branch will have Shopify comptaible folder structure
+
+Steps:
+
+1) Add git subtree 
+2) Make changes to source and commit
+3) Checkout compiled code branch and pull in backfills
+4) checkout source code branch and subtree pull
+5) Run build, commit and push to subtree
+
+ References: 
+- https://gist.github.com/SKempin/b7857a6ff6bddb05717cc17a44091202 
+- https://shopify.dev/themes/best-practices/version-control 
+
