@@ -19,7 +19,7 @@ Git subtree using branches
 
 Steps:
 
-1) Add git subtree 
+1) Add git subtree `git subtree add --prefix {local directory being pulled into} {remote repo URL} {remote branch} --squash`
 2) Make changes to source and commit
 3) Checkout compiled code branch and pull in backfills
 4) checkout source code branch and subtree pull
