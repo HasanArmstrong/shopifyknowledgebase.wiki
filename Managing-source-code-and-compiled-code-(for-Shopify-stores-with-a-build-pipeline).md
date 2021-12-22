@@ -10,7 +10,8 @@ Shopify solution Git subtree. https://shopify.dev/themes/best-practices/version-
 
 What is git subtree? Subtree is a reference to another repository url/branch/tag within a repository url/branch/tag
 
-![](https://pbs.twimg.com/media/EHMCnukXYAIZK3D?format=jpg&name=medium)
+My poor paint skills of git subtree below.
+![](https://cdn.shopify.com/s/files/1/0609/3321/0342/files/git-subtree.png?v=1640205577)
 
 Git subtree using branches
 
