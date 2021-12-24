@@ -22,8 +22,8 @@ Steps:
 
 1) Add git subtree `git subtree add --prefix {local directory being pulled into} {remote repo URL} {remote branch} --squash`
 2) Make changes to source and commit
-3) Checkout compiled code branch and pull in backfills `git subtree pull --prefix {local directory being pulled into} {remote repo URL} {remote branch} --squash`
-4) checkout source code branch and subtree pull
+3) Checkout compiled code branch and pull in backfills using `git pull`
+4) checkout source code branch and run subtree pull command to pull in merchant changes from compiled into source `git subtree pull --prefix {local directory being pulled into} {remote repo URL} {remote branch} --squash`
 5) Run build, commit and push to subtree `git subtree push --prefix {local directory being pulled into} {remote repo URL} {remote branch} --squash`
 
  References: 
