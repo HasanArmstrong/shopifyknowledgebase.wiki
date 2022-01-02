@@ -21,7 +21,10 @@ For E-commerce stores there are quite a few cool features that could be built us
 - Directions to store (see example [here](https://hasanarmstrong.com/pages/cool-js-for-e-commerce))
 
 Resources:
+
 https://developer.mozilla.org/en-US/docs/Web/API/Geolocation
+
 https://www.amazon.co.uk/JavaScript-Definitive-Guide-David-Flanagan/dp/1491952024
+
 https://developers.google.com/maps/documentation/javascript/examples/map-geolocation
 
