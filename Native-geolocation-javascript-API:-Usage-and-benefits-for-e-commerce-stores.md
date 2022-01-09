@@ -8,7 +8,7 @@ If successful it will returns an object where you can get the users long and lat
 
 It's even possible to track a user as they change location:
 
-`navigator.geolocation.watchPosition(success, error, options)`
+`navigator.geolocation?.watchPosition(success, error, options)`
 
 Within the options object you can pass in `enableHighAccuracy: true` for better geographic accuracy. Although without this it still did get my address correctly.
 
