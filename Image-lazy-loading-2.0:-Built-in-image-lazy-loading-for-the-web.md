@@ -64,9 +64,8 @@ In Shopify liquid there is also a way to lazy load using Shopify image_tag filte
 References:
 
 https://web.dev/browser-level-image-lazy-loading/
+
 https://shopify.dev/api/liquid/filters/html-filters#additional-attributes
-
-
 
 
 
