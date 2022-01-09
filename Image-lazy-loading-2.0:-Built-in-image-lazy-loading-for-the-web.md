@@ -58,9 +58,13 @@ The above script checks if the loading attribute is supported and if so adds the
 
 The img tag using the above script would look something like this `<img data-src="https://path-to-image-of-hasan" loading="lazy" class="lazyload" alt="Image of Hasan"/>`
 
+In Shopify liquid there is also a way to lazy load using Shopify image_tag filter. 
+`{{- settings.favicon | image_url: width: 2000 | image_tag: loading: 'lazy' -}}`
+
 References:
 
 https://web.dev/browser-level-image-lazy-loading/
+https://shopify.dev/api/liquid/filters/html-filters#additional-attributes
 
 
 
